@@ -1,0 +1,42 @@
+site_name: Documentation
+
+# Update after first Netlify deploy (Site configuration → Domain management)
+site_url: https://documentations.netlify.app/
+
+theme:
+  name: material
+
+markdown_extensions:
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - tables
+
+nav:
+  - Home: index.md
+  - Screen Recording Client:
+      - Overview: "Screen Recording Client/README.md"
+      - "1. Product overview": Screen Recording Client/01-product-overview.md
+      - "2. Windows platform": Screen Recording Client/02-windows-platform.md
+      - "3. .NET and C# stack": Screen Recording Client/03-dotnet-stack.md
+      - "4. Kestrel, HTTPS, and CORS": Screen Recording Client/04-kestrel-https-cors.md
+      - "5. SignalR": Screen Recording Client/05-signalr.md
+      - "6. System architecture": Screen Recording Client/06-system-architecture.md
+      - "7. ScreenRecorderCore": Screen Recording Client/07-screen-recorder-core.md
+      - "8. ScreenRecorderAgent": Screen Recording Client/08-screen-recorder-agent.md
+      - "9. FFmpeg": Screen Recording Client/09-ffmpeg.md
+      - "10. DisplayTracker": Screen Recording Client/10-display-tracker.md
+      - "11. IPC protocol": Screen Recording Client/11-ipc-protocol.md
+      - "12. Recording lifecycle": Screen Recording Client/12-recording-lifecycle.md
+      - "13. Upload and cloud storage": Screen Recording Client/13-upload-and-cloud-storage.md
+      - "14. Security": Screen Recording Client/14-security.md
+      - "15. Logging and observability": Screen Recording Client/15-logging-and-observability.md
+      - "16. Native libraries and Win32": Screen Recording Client/16-native-libraries-win32.md
+      - "17. Build pipeline and installer": Screen Recording Client/17-build-pipeline-installer.md
+      - "18. Solution projects reference": Screen Recording Client/18-solution-projects-reference.md
+      - "19. SignalR API reference": Screen Recording Client/19-signalr-api-reference.md
+      - "20. External client integration": Screen Recording Client/20-external-client-integration.md
+      - "21. FAQ and troubleshooting": Screen Recording Client/21-faq-troubleshooting.md
+      - "22. Glossary": Screen Recording Client/22-glossary.md
